@@ -1,0 +1,13 @@
+import { Router } from "express";
+import * as partidaController from "../controllers/partidasController.js";
+
+const router = Router();
+
+// 🔹 PARTIDAS
+router.get("/", partidaController.listar);
+router.get("/:id", partidaController.buscarPorId);
+router.post("/", partidaController.criar);
+router.put("/:id", partidaController.atualizar);
+router.delete("/:id", partidaController.deletar);
+
+export default router;
